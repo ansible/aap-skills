@@ -94,10 +94,9 @@ Each skill directory contains:
 
 ## Distribution
 
-Skills are distributed through three paths:
+Skills are distributed through two paths:
 
 - **Skills over MCP** — served as MCP Resources (`skill://aap/{id}`) from the [AAP MCP Server](https://github.com/ansible/aap-mcp-server)
-- **Compass / Lightforge** — registered as `AiResource` entities in the Red Hat catalog
 - **AAP product image** — the product set (`skills/aap-mcp-server/`) ships inside the aap-mcp-server container
 
 ## License
